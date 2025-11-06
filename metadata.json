@@ -1,0 +1,5 @@
+{
+  "name": "Shop-Sphere: Modern E-Commerce Platform",
+  "description": "A fully functional, modern e-commerce shopping app inspired by Amazon, featuring category-based browsing, advanced search, personalized recommendations, detailed product pages, a secure checkout flow, and order tracking. Built with React, TypeScript, and Tailwind CSS.",
+  "requestFramePermissions": []
+}
